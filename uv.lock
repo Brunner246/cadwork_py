@@ -1,0 +1,23 @@
+version = 1
+revision = 3
+requires-python = ">=3.14"
+
+[[package]]
+name = "cadwork-py"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "cwapi3d" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "cwapi3d", specifier = ">=32.443.7" }]
+
+[[package]]
+name = "cwapi3d"
+version = "32.443.7"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/96/49/ab4c8aa861e2f77bc8034ca275375b6a84b7e04683f8d7e2d77fc1957cf8/cwapi3d-32.443.7.tar.gz", hash = "sha256:65034fa6807d17ad978c51e60ab642d82b9756c83187c1e25e453716e3a69e97", size = 68357, upload-time = "2026-04-21T12:45:34.995Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e1/eb/b53dd3d0a9875ac9d5bda1797b6f3abc6226218c1dd022579d31df4d861d/cwapi3d-32.443.7-py3-none-any.whl", hash = "sha256:3984637ef9ced908543e4b95b9f873982bab0882750e4bbe4947bb59f5abf1b2", size = 89192, upload-time = "2026-04-21T12:45:33.45Z" },
+]
